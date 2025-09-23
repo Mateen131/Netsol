@@ -15,6 +15,7 @@ export default {
     extend: {
       fontFamily: {
         qualy: ['Qualy', ...defaultTheme.fontFamily.sans],
+        poppins: ['Poppins', ...defaultTheme.fontFamily.sans],
       },
       colors: {
         customGray: '#f5f5f5',   // custom gray

@@ -1,3 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.autocontent{
+    margin-left: 81px;
+    margin-right: 100px;
+    max-width: 90%;
+}

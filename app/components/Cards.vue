@@ -41,7 +41,7 @@ const cards = [
             </h2>
 
             <div class="flex">
-                <div class="text-gray-600 text-[17px] max-w-xl mt-[25px] mb-[40px]">
+                <div class="text-gray-600 text-[17px] max-w-xl mt-[25px] mb-[40px] font-poppins">
                     Stay informed with the latest from NETSOL—thought leadership, product updates, industry
                     perspectives, and company news, all in one place.
                 </div>
@@ -75,12 +75,14 @@ const cards = [
                     <!-- Content -->
                     <div class="p-4 md:p-5 flex-1 flex flex-col">
                         <!-- Tag -->
-                        <div v-if="c.tag" class="text-xs font-medium font-poppins-semibold text-sky-600  tracking-wide mb-2">
+                        <div v-if="c.tag"
+                            class="text-xs font-medium font-poppins-semibold text-sky-600  tracking-wide mb-2">
                             {{ c.tag }}
                         </div>
 
                         <!-- Title -->
-                        <h3 class="text-base md:text-lg font-bold font-poppins-semibold text-slate-900 leading-tight mb-2">
+                        <h3
+                            class="text-base md:text-lg font-bold font-poppins-semibold text-slate-900 leading-tight mb-2">
                             {{ c.title }}
                         </h3>
 
